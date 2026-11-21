@@ -1,8 +1,8 @@
 {
-  "version": "1.9.3",
-  "package": "https://raw.githubusercontent.com/pixelslimited/mmi-theme-releases/main/mmi-technologies-ltd-1.9.3.zip",
-  "sha256": "c8ade39ba1585579d7a2707f651ac3f30c7934ae8e1eb92e3642b5cd4323fd42",
-  "sig": "t1uGVht+gD5BUC1QAk4HNhmPeNv83C7vag/5UyEiw6CSURCy3yk9O9J9E/tiA1dnFOWr0R0y0JlF7sygzsdSDA==",
-  "notes": "1.9.3: one-time setup restores or creates the five pages and sets the site title",
-  "released": "2026-11-09"
+  "version": "1.9.4",
+  "package": "https://raw.githubusercontent.com/pixelslimited/mmi-theme-releases/main/mmi-technologies-ltd-1.9.4.zip",
+  "sha256": "48e0d74e19567bc6ebbe1e64a13c2dbbdee43cd5ef5bf5d95d4694fb70358feb",
+  "sig": "y/Bdld2aNrK5vsGo6ZhBnrEzqANO4mCJ3SeONmVmT96DjQn9c10Xk1GG62VC79gwrlX8AbN7luLWqTkkoF3nCw==",
+  "notes": "Staff dashboard: Sylva-style shell with sidebar, KPI cards, chart and motion (navy and blue)",
+  "released": "2026-11-21"
 }
