@@ -1,8 +1,8 @@
 {
-  "version": "1.9.4",
-  "package": "https://raw.githubusercontent.com/pixelslimited/mmi-theme-releases/main/mmi-technologies-ltd-1.9.4.zip",
-  "sha256": "48e0d74e19567bc6ebbe1e64a13c2dbbdee43cd5ef5bf5d95d4694fb70358feb",
-  "sig": "y/Bdld2aNrK5vsGo6ZhBnrEzqANO4mCJ3SeONmVmT96DjQn9c10Xk1GG62VC79gwrlX8AbN7luLWqTkkoF3nCw==",
-  "notes": "Staff dashboard: Sylva-style shell with sidebar, KPI cards, chart and motion (navy and blue)",
-  "released": "2026-11-21"
+  "version": "1.9.5",
+  "package": "https://raw.githubusercontent.com/pixelslimited/mmi-theme-releases/main/mmi-technologies-ltd-1.9.5.zip",
+  "sha256": "d3da04d7c3a5263e9a628380e0a614d198054ea0ea76669ce495b463c3a4713a",
+  "sig": "iCL5kxkbYvxYsCWZo7V/XQux+Zt0kA6fODHhTMknGW3FybE3FrwtFX9ZwZh3zkKxFl3s2qVEj88sABlxFRpmCA==",
+  "notes": "Release 1.9.5",
+  "released": "2026-11-29"
 }
