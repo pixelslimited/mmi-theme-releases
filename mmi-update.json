@@ -1,8 +1,8 @@
 {
-  "version": "1.9.5",
-  "package": "https://raw.githubusercontent.com/pixelslimited/mmi-theme-releases/main/mmi-technologies-ltd-1.9.5.zip",
-  "sha256": "d3da04d7c3a5263e9a628380e0a614d198054ea0ea76669ce495b463c3a4713a",
-  "sig": "iCL5kxkbYvxYsCWZo7V/XQux+Zt0kA6fODHhTMknGW3FybE3FrwtFX9ZwZh3zkKxFl3s2qVEj88sABlxFRpmCA==",
-  "notes": "Release 1.9.5",
-  "released": "2026-11-29"
+  "version": "1.9.6",
+  "package": "https://raw.githubusercontent.com/pixelslimited/mmi-theme-releases/main/mmi-technologies-ltd-1.9.6.zip",
+  "sha256": "7f121d9a035109e765e632cfc76075a82802147c5ca4914bbcdf60e20e5d5fe7",
+  "sig": "pTdLSQJHKZE8GIZHic7htyBzmqBVAYu0XppEJUO8prM7tdP1FBpTDH4FsqFIiUA3xnY7nuzgzoc5rfB4t3CRCQ==",
+  "notes": "Launch essentials: 404, meta and sharing tags, favicons, legal and thank-you pages, mobile action bar, form states, cookie notice, visit counts",
+  "released": "2026-12-14"
 }
